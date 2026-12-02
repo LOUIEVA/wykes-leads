@@ -1,0 +1,56 @@
+{
+  "id": "wykes",
+  "title": "Wykes Contracts",
+  "summary": "Wykes Contracts brand look built on the lifestyle theme: deep forest-green ink and cards, Wykes green accent, warm stone paper, the Wykes logo plate on every frame and a forest contact bar with the quotations number. Real job photos stay the hero.",
+  "categories": [
+    "overlays",
+    "text",
+    "effects",
+    "transitions",
+    "fonts",
+    "captions",
+    "voiceover",
+    "d3",
+    "three",
+    "lottie"
+  ],
+  "pieceFonts": [
+    "900 20px \"Inter Tight\"",
+    "800 20px \"Inter Tight\"",
+    "700 20px \"Inter Tight\"",
+    "600 20px \"Inter Tight\"",
+    "800 20px Montserrat",
+    "700 20px Caveat",
+    "20px \"Instrument Serif Italic\""
+  ],
+  "look": {
+    "surface": "#F4F2EC",
+    "ink": "#1E2A20",
+    "dim": "#5F6B60",
+    "line": "#D9D3C4",
+    "accent": "#3B7A4A",
+    "accent2": "#489359",
+    "head": "Inter Tight",
+    "headWeight": 900,
+    "body": "Inter Tight",
+    "mono": "Inter Tight",
+    "card": "paper",
+    "radius": 32
+  },
+  "colors": {
+    "forest": "#1E2A20",
+    "green": "#3B7A4A",
+    "leaf": "#489359",
+    "stone": "#F4F2EC",
+    "line": "#D9D3C4",
+    "muted": "#5F6B60",
+    "greenSoft": "#E8F2EA",
+    "white": "#FFFFFF"
+  },
+  "frame": {
+    "background": "#F4F2EC",
+    "headingFont": "\"Inter Tight\"",
+    "headingColor": "#1E2A20"
+  },
+  "extends": "lifestyle"
+}
