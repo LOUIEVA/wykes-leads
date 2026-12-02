@@ -12,6 +12,9 @@ st.ADS = {
   'meme2-rain': dict(photo='sets/S6_grey-black-posts_2.jpg', fy=.3, title=('Things that rot in Irish rain', 'Timber fences. Not this one.', 'composite won’t rot'), ticks=[], tag=TAG),
   'meme3-neighbour': dict(photo='sets/S5_black_1.jpg', fy=.35, title=('Your neighbour, every Saturday', 'Out painting the fence', 'you: kettle on, composite never needs it'), ticks=[], tag=TAG),
   'meme4-wood': dict(photo='sets/S1_teak-job_2.jpg', fy=.35, title=('Ask a fencer for a joke', 'Wood you believe it?', 'no painting, no staining, no rot'), ticks=[], tag=TAG),
+  'meme6-season': dict(photo='sets/S2_charcoal-run_2.jpg', fy=.3, title=('Fence painting season', 'Cancelled.', 'composite never needs painting or staining'), ticks=[], tag=TAG),
+  'meme7-winter': dict(photo='sets/S7_grey-concrete-posts_2.jpg', fy=.35, title=('Old fence after another Irish winter', 'Time for a new one?', 'we take the old one away'), ticks=[], tag=TAG),
+  'meme8-santa': dict(photo='clive3/P01_black-patio.jpg', fy=.35, title=('Dear Santa', 'A fence I never have to paint', 'composite, supplied and fitted anywhere in Ireland'), ticks=[], tag=TAG),
   'meme5-sit': dict(photo='clive3/P04_grey-black-posts-gravel.jpg', fy=.3, title=('We never sit on the fence', 'We fit them', 'composite, supplied and fitted anywhere in Ireland'), ticks=[], tag=TAG),
 }
 LOGO = {'piece': 'overlays/logo-plate', 'start': .2, 'end': DUR, 'props': {'x': 1010, 'y': TOP, 'width': 330, 'anchor': 'end', 'variant': 'white'}}
